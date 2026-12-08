@@ -48,7 +48,6 @@ Run the remaining commands from this directory with the environment active. A su
 README.md                       Setup, run commands and interpretation
 ARCHITECTURE.md                 Signal processing, model and verification protocol
 PRD.md                          Requirements and acceptance criteria
-TODO.md                         Implementation checklist
 requirements.txt                Pinned direct Python dependencies
 import_isruc.py                 Download and convert the measured waveform excerpts
 pipeline.py                     Condition, split, train, calibrate and evaluate
@@ -145,4 +144,3 @@ The public repository includes the measured trial scores, source manifest and se
 
 - [Architecture](ARCHITECTURE.md) describes tensor transformations, model components and cohort boundaries.
 - [Product requirements](PRD.md) defines the six implementation stages and their acceptance criteria.
-- [Implementation checklist](TODO.md) records completion of the planned work.
