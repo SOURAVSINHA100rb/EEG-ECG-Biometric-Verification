@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+runs/artificial-smoke/
+data/isruc-ii/paired.csv.gz
+data/upstream/release-v1.0/*.zip

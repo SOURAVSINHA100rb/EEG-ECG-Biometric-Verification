@@ -1,0 +1,17 @@
+subject_id,session_id,cohort,role,windows
+sub-II007,ses-1,training,training,60
+sub-II007,ses-2,training,training,60
+sub-II002,ses-1,training,training,60
+sub-II002,ses-2,training,training,60
+sub-II006,ses-1,training,training,60
+sub-II006,ses-2,training,training,60
+sub-II001,ses-1,training,training,60
+sub-II001,ses-2,training,training,60
+sub-II004,ses-1,calibration,enrollment,60
+sub-II004,ses-2,calibration,probe,60
+sub-II005,ses-1,calibration,enrollment,60
+sub-II005,ses-2,calibration,probe,60
+sub-II003,ses-1,test,enrollment,60
+sub-II003,ses-2,test,probe,60
+sub-II008,ses-1,test,enrollment,60
+sub-II008,ses-2,test,probe,60

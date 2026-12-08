@@ -1,0 +1,36 @@
+{
+  "source": "data/isruc-ii/paired.csv.gz",
+  "seed": 42,
+  "rate": 200,
+  "epochs": 10,
+  "train": [
+    "sub-II007",
+    "sub-II002",
+    "sub-II006",
+    "sub-II001"
+  ],
+  "calibration": [
+    "sub-II004",
+    "sub-II005"
+  ],
+  "test": [
+    "sub-II003",
+    "sub-II008"
+  ],
+  "genuine": 120,
+  "impostor": 120,
+  "attention": {
+    "threshold": 0.7365038394927979,
+    "auc": 0.9993055555555556,
+    "eer": 0.016666666666666663,
+    "far": 0.0,
+    "frr": 0.38333333333333336
+  },
+  "llr": {
+    "threshold": 0.06687748233021917,
+    "auc": 1.0,
+    "eer": 0.0,
+    "far": 0.0,
+    "frr": 0.21666666666666667
+  }
+}
